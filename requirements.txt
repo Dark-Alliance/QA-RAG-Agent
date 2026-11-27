@@ -1,0 +1,9 @@
+
+ibm-watsonx-ai
+langchain
+langchain-ibm
+langchain-community
+langchain-core
+pypdf
+chromadb
+gradio
